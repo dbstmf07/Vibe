@@ -8,3 +8,5 @@ ultralytics
 scikit-learn
 fpdf2
 fpdf
+streamlit_mic_recorder
+speech_to_text
